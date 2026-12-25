@@ -141,3 +141,5 @@ Credit: gh-ascii by sachinthapa572, MIT licence, https://www.npmjs.com/package/@
 - proot-distro is by the Termux team. It is under the GPL-3.0 licence.
 - Gentoo is its own project.
 - gh-ascii is by sachinthapa572, MIT licence, https://www.npmjs.com/package/@sachinthapa572/gh-ascii
+
+For more customization options, see my other repos: https://github.com/Tracyorama?tab=repositories
