@@ -1,0 +1,23 @@
+name: Add Gentoo screenshot
+on:
+  push:
+    paths:
+      - .github/workflows/add-gentoo-jpg.yml
+permissions:
+  contents: write
+jobs:
+  add-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the screenshot
+        run: |
+          mkdir -p docs
+          curl -fsSL "https://www.codebuff.com/api/v1/generate-image/b5dbb1ab-7441-42f3-b487-91a49bf2bf4e.jpg" -o docs/gentoo.jpg
+      - name: Commit the screenshot
+        run: |
+          git config user.name "Tracy Wells"
+          git config user.email "Tracyorama@criptext.com"
+          git add docs/gentoo.jpg
+          git commit -m "Add Gentoo screenshot [skip ci]"
+          git push

@@ -6,6 +6,10 @@ proot-distro 5 installs Gentoo from a Docker image.
 I tested these steps on a Nokia XR20, on Android, arm64, on 2026-12-25.
 The steps below are the exact ones I ran, and they worked.
 
+![Gentoo on Termux with TracyMux prompt and GitHub stats](docs/gentoo.jpg)
+
+My Gentoo login: the Gentoo logo, my prompt and my GitHub stats.
+
 ## Prerequisites
 
 1. Install Termux. Get it from F-Droid (https://f-droid.org/packages/com.termux/) or from GitHub (https://github.com/termux/termux-app).
