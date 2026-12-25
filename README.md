@@ -91,6 +91,13 @@ source ~/.bashrc
 The skull is plain text. Termux draws it, so it works inside Gentoo without anything extra.
 You can make it your own. Replace Tracy and Mux with your own name, for example your first name, or a name you like. You can also change the colors.
 
+A new Gentoo login reads `~/.bash_profile`, so it skips `~/.bashrc`. To get your prompt and neofetch at every login, run these two lines once inside Gentoo:
+```
+echo 'source ~/.bashrc' >> ~/.bash_profile
+echo 'neofetch' >> ~/.bashrc
+```
+Then type `exit` and log in again with `plg`.
+
 ## GitHub stats card with gh-ascii (optional)
 
 These are the same steps as in my other guide, https://github.com/Tracyorama/Tracyorama (termux/GH-ASCII-HOWTO.md), done in Gentoo.
