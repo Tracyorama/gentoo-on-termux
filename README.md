@@ -89,7 +89,7 @@ EOF
 source ~/.bashrc
 ```
 The skull is plain text. Termux draws it, so it works inside Gentoo without anything extra.
-You can change the name and the colors in that line.
+You can make it your own. Replace Tracy and Mux with your own name, for example your first name, or a name you like. You can also change the colors.
 
 ## GitHub stats card with gh-ascii (optional)
 
