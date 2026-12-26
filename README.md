@@ -159,6 +159,7 @@ Warning: Pentoo is built for amd64/x86 only. On an arm64 phone, meta-packages su
 ## Notes and credits
 
 - Tested by Tracy Wells: https://github.com/Tracyorama and https://tracyorama.github.io
+- Built with Buffy, who lives at [Freebuff](https://freebuff.com/?ref=ref-1340a096-294b-403e-978a-1e81b0ed0ea7&via=rewards_link)
 - proot-distro is by the Termux team. It is under the GPL-3.0 licence.
 - Gentoo is its own project.
 - gh-ascii is by sachinthapa572, MIT licence, https://www.npmjs.com/package/@sachinthapa572/gh-ascii
