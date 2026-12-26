@@ -135,6 +135,25 @@ Replace Tracyorama with your own GitHub name.
 The package uses onnxruntime, which has no build for Android. That is why `--ignore-scripts` and `--force` are needed. `--no-cutout` keeps the full avatar.
 Credit: gh-ascii by sachinthapa572, MIT licence, https://www.npmjs.com/package/@sachinthapa572/gh-ascii
 
+## Pentoo overlay (optional)
+
+The Pentoo overlay adds security-testing tools to Gentoo.
+
+These commands worked on my Nokia XR20 in Termux:
+```
+emerge --ask --getbinpkg eselect-repository dev-vcs/git
+eselect repository enable pentoo
+emaint sync -r pentoo
+```
+
+If the sync fails to reach GitHub, add this line to `/etc/hosts`:
+```
+140.82.114.4 github.com
+```
+Then sync again with `emaint sync -r pentoo`.
+
+Warning: Pentoo is built for amd64/x86 only. On an arm64 phone, meta-packages such as `pentoo/pentoo` and big suites like Metasploit will not install. Install small single tools instead, one at a time. Run `emerge --search pentoo` to find them.
+
 ## Notes and credits
 
 - Tested by Tracy Wells: https://github.com/Tracyorama and https://tracyorama.github.io
