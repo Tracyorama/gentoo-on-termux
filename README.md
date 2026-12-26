@@ -82,6 +82,8 @@ emerge --ask --getbinpkg net-libs/nodejs
 The package may still print kernel warnings about missing kernel sources. On a phone these are harmless.
 Run `neofetch` to test it.
 
+Tip: some packages still have to compile, and a long build can lose the connection. Start a tmux session first with `tmux new -s tracy`, then run `emerge` inside it. Press Ctrl-b, then d to leave it running. `tmux ls` shows the session is still there, and `tmux attach -t tracy` takes you back. If Android kills Termux fully, the session can still end.
+
 ## My prompt (optional)
 
 This is my TracyMux prompt. It has a Parrot style look.
