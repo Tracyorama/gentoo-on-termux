@@ -84,6 +84,19 @@ Run `neofetch` to test it.
 
 Tip: some packages still have to compile, and a long build can lose the connection. Start a tmux session first with `tmux new -s yourname`, then run `emerge` inside it. Press Ctrl-b, then d to leave it running. `tmux ls` shows the session is still there, and `tmux attach -t yourname` takes you back. If Android kills Termux fully, the session can still end.
 
+## Signal 9 (out of memory)
+
+Android can stop an app that uses too much memory. When that happens, Termux closes and you see "Signal 9".
+
+These two steps fixed it for me:
+1. Stop the phone from sleeping while a build runs:
+```
+termux-wake-lock
+```
+2. Keep Termux open on the screen until the command ends.
+
+When you are done, run `termux-wake-unlock`.
+
 ## My prompt (optional)
 
 This is my TracyMux prompt. It has a Parrot style look.
