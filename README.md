@@ -176,7 +176,7 @@ Warning: Pentoo is built for amd64/x86 only. On an arm64 phone, meta-packages su
 Keep your package list and search index fresh with a few commands:
 
 - `emaint --sync` updates your package list. Run it at most once a day.
-- `eix-update` rebuilds the eix search index. Run it after a sync.
+- `eix-update` rebuilds the eix search index. Run it after a sync. This only works if you installed eix first.
 - `emerge --sync` does the same job as `emaint --sync`. Use one or the other.
 
 Gentoo asks users not to sync more than once a day. Too many syncs can get you temporarily blocked from the servers.
