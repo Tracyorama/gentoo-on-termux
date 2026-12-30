@@ -84,21 +84,6 @@ Run `neofetch` to test it.
 
 Tip: some packages still have to compile, and a long build can lose the connection. Start a tmux session first with `tmux new -s yourname`, then run `emerge` inside it. Press Ctrl-b, then d to leave it running. `tmux ls` shows the session is still there, and `tmux attach -t yourname` takes you back. If Android kills Termux fully, the session can still end.
 
-## Signal 9 (out of memory)
-
-Android can stop an app that uses too much memory. When that happens, Termux closes and you see "Signal 9".
-
-These steps fixed it for me:
-1. Stop the phone from sleeping while a build runs:
-```
-termux-wake-lock
-```
-2. Keep Termux open on the screen until the command ends.
-3. In phone Settings, Apps, Termux, Battery, pick Unrestricted.
-4. In Developer options, turn on "Disable child process restrictions". Leave "Background process limit" at Standard limit.
-
-When you are done, run `termux-wake-unlock`.
-
 ## My prompt (optional)
 
 This is my TracyMux prompt. It has a Parrot style look.
@@ -170,6 +155,18 @@ If the sync fails to reach GitHub, add this line to `/etc/hosts`:
 Then sync again with `emaint sync -r pentoo`.
 
 Warning: Pentoo is built for amd64/x86 only. On an arm64 phone, meta-packages such as `pentoo/pentoo` and big suites like Metasploit will not install. Install small single tools instead, one at a time. Run `emerge --search pentoo` to find them.
+
+## System maintenance
+
+Keep your package list and search index fresh with a few commands:
+
+- `emaint --sync` updates your package list. Run it at most once a day.
+- `eix-update` rebuilds the eix search index. Run it after a sync.
+- `emerge --sync` does the same job as `emaint --sync`. Use one or the other.
+
+Gentoo asks users not to sync more than once a day. Too many syncs can get you temporarily blocked from the servers.
+
+Be patient. A sync and compiling packages can take a while, especially on a phone.
 
 ## Notes and credits
 
