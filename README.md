@@ -152,6 +152,13 @@ Replace Tracyorama with your own GitHub name.
 The package uses onnxruntime, which has no build for Android. That is why `--ignore-scripts` and `--force` are needed. `--no-cutout` keeps the full avatar.
 Credit: gh-ascii by sachinthapa572, MIT licence, https://www.npmjs.com/package/@sachinthapa572/gh-ascii
 
+## More customization (optional)
+
+For the keyboard, wallpaper, banners and Termux welcome screen, see my other repo:
+https://github.com/Tracyorama/termux-keyboard-and-display
+
+Those steps run in Termux. Inside Gentoo, the tools that do the same jobs are fastfetch or hyfetch for the system info and the display logo, and gh-ascii for the GitHub stats card. They are set up in the sections above.
+
 ## Pentoo overlay (optional)
 
 The Pentoo overlay adds security-testing tools to Gentoo.
